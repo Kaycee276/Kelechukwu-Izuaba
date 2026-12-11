@@ -54,3 +54,14 @@ export default tseslint.config({
 ```
 
 # Kelechukwu's official portfolio
+
+## Telegram alerts for contact messages
+
+Every contact form submission is saved to the database and also sent to you on Telegram.
+
+1. Message [@BotFather](https://t.me/BotFather), send `/newbot`, and copy the bot token it gives you.
+2. Open a chat with your new bot and send it any message (bots can't message you first).
+3. Get your chat id: open `https://api.telegram.org/bot<TOKEN>/getUpdates` in your browser and copy `message.chat.id`.
+4. Add `TELEGRAM_BOT_TOKEN` and `TELEGRAM_CHAT_ID` to your hosting provider's environment variables (and to `.env` for local dev), then redeploy.
+
+If either variable is missing or Telegram is down, the form still works and the message is still saved.
