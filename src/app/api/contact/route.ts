@@ -1,6 +1,7 @@
 import { NextResponse } from "next/server";
 import { db } from "@db/index";
 import { messages } from "@db/schema";
+import { notifyTelegram } from "@/lib/telegram";
 
 export async function POST(request: Request) {
   try {
@@ -29,6 +30,15 @@ export async function POST(request: Request) {
     } catch (dbErr) {
       console.log(`[Contact Message Received] ${name} <${email}>: ${message}`, dbErr);
     }
+
+    // Ping the site owner on Telegram. notifyTelegram never throws and gives up
+    // after a few seconds, so a Telegram problem can't break the form.
+    await notifyTelegram({
+      name: String(name).trim(),
+      email: String(email).trim(),
+      message: String(message).trim(),
+      savedToDb: insertedData !== null,
+    });
 
     return NextResponse.json({
       success: true,
