@@ -3,6 +3,14 @@ import { projects } from "./schema";
 
 const initialProjects = [
   {
+    title: "Cicero",
+    description:
+      "Cicero is a drop-in wallet connection kit for shielded Zcash, built to feel like RainbowKit for Zcash. React and Next.js apps can connect Zucchini, Zashi, Ywallet and viewing-key wallets, sync Mainnet and Testnet automatically, and show live ZEC balances with USD conversion. It ships on npm as @cicero-zcash/react and won 1st place at the IWB BlockchainUNN Hackathon 2026.",
+    tags: JSON.stringify(["React", "Next.js", "TypeScript", "Zcash", "Tailwind", "npm"]),
+    link: "https://cicero-eight.vercel.app",
+    repo: "https://github.com/Kaycee276/cicero",
+  },
+  {
     title: "Chesster",
     description:
       "Chesster is an online two-player chess game where players create or join sessions using shareable game codes, with all moves validated and tracked in real time. Every game and its full move history are saved to a database, ensuring a persistent and reliable playing experience.",
