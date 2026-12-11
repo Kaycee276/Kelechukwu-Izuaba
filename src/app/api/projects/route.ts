@@ -12,6 +12,15 @@ async function isAuthorized() {
 
 const fallbackProjects = [
   {
+    id: 13,
+    title: "Cicero",
+    description:
+      "Cicero is a drop-in wallet connection kit for shielded Zcash, built to feel like RainbowKit for Zcash. React and Next.js apps can connect Zucchini, Zashi, Ywallet and viewing-key wallets, sync Mainnet and Testnet automatically, and show live ZEC balances with USD conversion. It ships on npm as @cicero-zcash/react and won 1st place at the IWB BlockchainUNN Hackathon 2026.",
+    tags: ["React", "Next.js", "TypeScript", "Zcash", "Tailwind", "npm"],
+    link: "https://cicero-eight.vercel.app",
+    repo: "https://github.com/Kaycee276/cicero",
+  },
+  {
     id: 12,
     title: "KP",
     description:
